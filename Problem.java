@@ -1,4 +1,4 @@
-abstract class Problem{
+public abstract class Problem{
     private int leftOperand;
     private int rightOperand;
     
@@ -23,6 +23,6 @@ abstract class Problem{
         this.rightOperand = operand;
     }
     
-    abstract int getSolution();
+    public abstract int getSolution();
 
 }

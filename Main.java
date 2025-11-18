@@ -1,5 +1,5 @@
-import java.util.*;
 import java.io.*;
+import java.util.*;
 public class Main {
 	public static void main(String[] args) {
 
@@ -30,7 +30,7 @@ public class Main {
 				System.out.println("Incorrect. The correct answer was " + quiz.get(i).getSolution());
 			}
 		}
-		System.out.printf("You got %d/%d correct.",correct,quiz.getCount());
+		System.out.printf("You got %d/%d correct.\n",correct,quiz.getCount());
 
 	}
 }
